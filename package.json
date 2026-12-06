@@ -23,7 +23,6 @@
         "uxui-project-backend": "."
     },
     "scripts": {
-        "dev": "nodemon --exec tsx index.ts",
-        "build": "bun build src/index.ts --outdir dist --target node"
+        "dev": "nodemon --exec tsx index.ts"
     }
 }
