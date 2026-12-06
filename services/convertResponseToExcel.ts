@@ -1,6 +1,6 @@
 import ExcelJS from "exceljs";
 import type { Response } from "express";
-import type { IResponse } from "@/models/response.model";
+import type { IResponse } from "../models/response.model";
 
 export async function sendExcelResponse(
     responses: IResponse[],

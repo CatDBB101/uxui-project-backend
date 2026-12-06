@@ -1,11 +1,11 @@
 import express, { type Express, type Request, type Response } from "express";
-import { connectDB } from "@/services/db.ts";
+import { connectDB } from "./services/db.ts";
 import * as dotenv from "dotenv";
 dotenv.config();
 
-import TeacherRouter from "@/routes/teacher.route.ts";
-import StudentRouter from "@/routes/student.route.ts";
-import FormRouter from "@/routes/form.route.ts";
+import TeacherRouter from "./routes/teacher.route.ts";
+import StudentRouter from "./routes/student.route.ts";
+import FormRouter from "./routes/form.route.ts";
 
 connectDB(process.env.DB_URI!);
 

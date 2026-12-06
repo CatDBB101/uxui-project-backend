@@ -19,10 +19,11 @@
         "dotenv": "^17.4.2",
         "exceljs": "^4.4.0",
         "express": "^5.2.1",
-        "mongoose": "^9.10.1"
+        "mongoose": "^9.10.1",
+        "uxui-project-backend": "."
     },
     "scripts": {
         "dev": "nodemon --exec tsx index.ts",
-	"build": "bun build src/index.ts --outdir dist --target node"
+        "build": "bun build src/index.ts --outdir dist --target node"
     }
 }

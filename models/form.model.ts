@@ -1,4 +1,4 @@
-import { type TQuestionForm } from "@/types/questionForm.type";
+import { type TQuestionForm } from "../types/questionForm.type";
 import mongoose, { Schema, Document } from "mongoose";
 
 export interface questionForm {

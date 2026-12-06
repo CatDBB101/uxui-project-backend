@@ -1,10 +1,10 @@
 import { Router, type Request, type Response } from "express";
-import Student from "@/models/student.model";
-import Teacher from "@/models/teacher.model";
-import { verifyCookieMiddleware } from "@/middlewares/cookie.middleware";
-import State from "@/models/state.model";
-import Workshop from "@/models/workshop.model";
-import ResponseModel from "@/models/response.model";
+import Student from "../models/student.model";
+import Teacher from "../models/teacher.model";
+import { verifyCookieMiddleware } from "../middlewares/cookie.middleware";
+import State from "../models/state.model";
+import Workshop from "../models/workshop.model";
+import ResponseModel from "../models/response.model";
 
 const router = Router({ mergeParams: true });
 

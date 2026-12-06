@@ -1,4 +1,4 @@
-import { TypeStack, type TStack } from "@/types/stack.type";
+import { TypeStack, type TStack } from "../types/stack.type";
 import mongoose, { Schema, Document } from "mongoose";
 
 export interface IWorkshop {

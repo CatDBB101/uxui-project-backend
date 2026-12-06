@@ -1,6 +1,6 @@
-import Student from "@/models/student.model";
-import Teacher from "@/models/teacher.model";
-import type { TAccount } from "@/types/account.type";
+import Student from "../models/student.model";
+import Teacher from "../models/teacher.model";
+import type { TAccount } from "../types/account.type";
 import type { NextFunction, Request, Response } from "express";
 
 // Removed unnecessary 'async' from the factory function wrapper

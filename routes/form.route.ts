@@ -1,8 +1,8 @@
 import { Router, type Request, type Response } from "express";
 import { Redis } from "@upstash/redis";
-import type { questionForm } from "@/models/form.model";
+import type { questionForm } from "../models/form.model";
 import * as dotenv from "dotenv";
-import Form from "@/models/form.model";
+import Form from "../models/form.model";
 dotenv.config();
 
 const redis = new Redis({
